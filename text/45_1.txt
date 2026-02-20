@@ -1,0 +1,22 @@
+<!-- Edcorner Learning JS Concepts -->
+
+Syntax
+do
+
+code to be executed
+while (variable<endvalue) ;
+Example
+The example below uses a do...while loop. The do...while loop will always be executed at
+least once, even if the condition is false, because the statements are executed before the
+
+condition is tested:
+
+Example
+do
+
+{
+x=x + "The number is " + i + “<br />";
+i++;
+
+}
+while (i<5);

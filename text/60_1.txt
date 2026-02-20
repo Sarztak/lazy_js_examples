@@ -1,0 +1,25 @@
+@#2eas
+
+<html
+
+head:
+
+script type="
+function popup() {
+
+alert(“He »)
+}
+</script></head>
+input type="bu " value=
+onmouseover= onMouseout="
+
+</body></htm1>
+
+Run >
+
+<br
+
+onclick="'
+
+Click Mel!
+

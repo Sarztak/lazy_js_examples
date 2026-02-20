@@ -1,0 +1,1088 @@
+JAVASCRIPT
+LEARNING GUIDE
+WITH
+
+Jo EMINENT
+PROJECTS
+
+
+Hello World!
+
+<html>
+<body>
+<script type="text/JavaScript"™>
+document .write("“Hello Wor] )
+</body>
+
+</html>
+
+
+<!-- Edcorner Learning JS Concepts-->
+
+Next, we added an optional HTML comment that surrounds our
+JavaScript code. If a browser does not support JavaScript, it will
+not display our code in plain text to the user! The comment was
+ended with a "//-->" because "//" signifies a comment in JavaScript.
+We add that to prevent a browser from reading the end of the HTML
+comment in as a piece of JavaScript code.
+
+<!-- Edcorner Learning JS Concepts-->
+
+JavaScript document.write
+
+The final step of our script was to use a function called
+document.write, which writes a string into our HTML document.
+document.write can be used to write text, HTML, or a little of both.
+We passed the famous string of text to the function to spell out
+“Hello World!" which it printed to the screen.
+
+@
+
+html
+
+<head
+
+script type="te
+<l--
+
+function popup() {
+alert( llo We
+
+}
+
+/script>
+
+/head
+<body>
+
+input type="but onclick="
+value= >
+
+body
+
+html
+
+Hl
+)
+Q
+&
+
+Run
+
+popup
+
+
+File myjs.js Contents:
+
+function popup() {
+alert(“Hello World”)
+
+}
+
+HTML © JavaScript Code:
+
+<html>
+
+<head>
+
+<script src="myjs.js">
+
+</script>
+
+</head>
+
+<body>
+
+<input type="button" onclick="popup()” value="Click Me!">
+</body>
+
+</html>
+
+var name="Edcorner"
+
+var name = "Edcorner"
+
+
+— English Example |
+2 sii, (aea
+| Subtraction 6-2
+* Multiplication 5 * 3
+/ Division err —
+%SModulus~—43 0610
+
+
+two plus ten =
+pt ten * ten = 10
+
+ten / tw
+
+script type="te
+
+var two =
+var ten =
+var linebreak =
+
+document .write(“two plus )
+var result = two + ten
+
+document ..write(result)
+
+document .write(linebreak)
+
+document .write( r=)
+result = ten * ten
+
+document .write(result)
+document .write(linebreak)
+
+document ..write(“ter two )
+result = ten / two
+document .write(result)
+
+script
+body>
+
+
+Operator English Example Result
+= Equal To x==y {false
+{= Not Equal To x!=y tue
+< ‘Less Than x<y true
+> Greater Than x>y false
+= ‘Less Than or EqualTo x<=y _ true
+>= Greater Than or Equal Tox>=y false
+
+
+Escape Character Represented
+Sequences
+\b Backspace
+\f Form feed
+INew line
+\r Carriage return
+\t Tab
+\' Single quote
+\" Double quote
+\\ IBackslash
+‘NN INN is a hexadecimal number that identifies a character in the Latin-1
+
+character set.
+
+
+<script>
+
+var a=10,b=20;
+
+document .write(a +"<br>" +b);
+</script>
+
+
+How to Define a Function
+Syntax
+
+function functionname()
+{
+
+some code
+
+}
+
+HTML © JavaScript Code:
+<html>
+<head>
+<script type="text/javascript">
+<l--
+function popup() {
+alert(“Hello World”)
++
+
+//—>
+
+</script>
+
+</head>
+
+<body>
+
+<input type="button" onclick="popup()" value="popup™>
+</body>
+
+</html>
+
+You can send as many arguments as you like, separated
+by commas (,)
+
+myFunction(argument1,argumentz2)
+
+Declare the argument, as variables, when you declare
+the function:
+
+function myFunction(var1,var2)
+
+{
+
+some code
+
+}
+
+@ =e © O / hn
+
+button onclick= r ng','JS Try
+it</button>
+
+script>
+
+function myFunction(name, job)
+
+{
+
+t
+
+alert( “+ name + ", the " + job);
+
+}
+
+script>
+
+
+<!-- Edcorner Learning JS Concepts
+
+<script type="text/javascript”>
+Var my Num = 7;
+
+if(myNum == 7){
+document .write(“Lucky 7!");
+}
+
+</script>
+
+<!-- Edcorner Learning JS Concepts -->
+
+<script type="text/javascript">
+var myNum = 10;
+
+if(myNum == 7){
+document .write("“Lucky 7!");
+felse{
+
+document .write("You're not very lucky today...");
+
+</script>
+
+<!-- Edcorner Learning JS Concepts -->
+
+Syntax
+if (condition1)
+
+code to be executed if conditioni is true
+else if (condition2)
+
+code to be executed if condition2 is true
+
+}
+
+else
+
+code to be executed if neither condition1 nor condition2
+is true
+| y
+
+<!-- Edcorner Learning JS Concepts -->
+if (time<10)
+x="Good morning”;
+i
+else if (time<20)
+{
+x="Good day";
+}
+else
+x="Good evening”;
+
+}
+The result of x will be:
+Good day
+
+<!-- Edcorner Learning JS Concepts -->
+
+Use the switch statement to select one of many blocks of
+code to be executed.
+
+ws
+
+switch(n)
+
+{
+
+case 1:
+execute code block 1
+break;
+
+case 2:
+execute code block 2
+break;
+
+default:
+code to be executed if n is different from case 1 and 2
+
+}
+
+<!-- Edcorner Learning JS Concepts-->
+
+Display today's weekday-name. Note that Sunday=0, Monday=1, Tuesday=2, etc:
+var day=new Date().getDay();
+
+switch (day)
+
+case @:
+x="Today it's Sunday";
+break;
+
+case 1:
+x="Today it's Monday";
+break;
+
+case 2:
+x="Today it's Tuesday";
+break;
+
+case 3:
+x="Today it's Wednesday";
+break;
+
+case 4:
+x="Today it's Thursday";
+break;
+
+case 5:
+x="Today it's Friday";
+break;
+
+case 6:
+x="Today it's Saturday";
+break;
+
+I
+
+The result of x will be:
+
+Today it's Tuesday
+
+<!-- Edcorner Learning JS Concepts-->
+
+Use the default keyword to specify what to do if there is no match:
+Example
+
+If it is NOT Saturday or Sunday, then write a default message:
+
+var day=new Date().getDay();
+
+switch (day)
+
+{
+
+case 6:
+x="Today it's Saturday”;
+break;
+case Q:
+x="Today it's Sunday";
+break;
+default:
+x="Looking forward to the Weekend”;
+}
+
+The result of x will be:
+Looking forward to the Weekend
+
+<!-- Edcorner Learning JS Concepts -->
+Syntax
+
+for (variable=startvalue;variable<endvalue;variable-variable+increment)
+{
+
+code to be executed
+
+}
+
+Example
+for (i=@; i<5; i++)
+{
+x=x + "The number is
+iu
+The Break Statement
+The break statement breaks the loop and continue executing the code that follows after the
+loop (if any).
+Example
+for (i=0;1<10;i++)
+
++i+ "<br />";
+
+{
+
+if (i=-3)
+£
+break;
+}
+
+x=x + “The number is
+
+}
+
++ i+ “<br />";
+
+<!-- Edcorner Learning JS Concepts -->
+
+Syntax
+while (variable<endvalue)
+
+if
+
+code to be executed
+
+t
+Note: The < could be any comparing operator.
+Example
+
+The example below defines a loop that starts with i=@. The loop will continue to run as long
+as i is less than 5. i will increase by 1 each time the loop runs:
+
+Example
+
+while (i<5)
+{
+x=x + "The number is " + i+ “<br />";
+itt;
+
+y
+
+<!-- Edcorner Learning JS Concepts -->
+
+Syntax
+do
+
+code to be executed
+while (variable<endvalue) ;
+Example
+The example below uses a do...while loop. The do...while loop will always be executed at
+least once, even if the condition is false, because the statements are executed before the
+
+condition is tested:
+
+Example
+do
+
+{
+x=x + "The number is " + i + “<br />";
+i++;
+
+}
+while (i<5);
+
+comments in my JavaScript code!
+
+<script type="text/javascript">
+<!--
+
+document.write(“comments in my JavaScript code!");
+
+</script>
+
+
+multi-line comments!
+
+<script type="text/javascript">
+<!--
+document .write("“multi-line comments!");
+
+</script>
+
+
+FootballBaseballCricket
+
+<script type="text/javascript™>
+
+var myArray = new Array();
+
+myArray[@] = “Football”;
+myArray[1] = “Baseball”;
+myArray[2] = “Cricket”;
+
+document.write(myArray[@] + myArray[1] + myArray[2]);
+</script>
+
+
+Show alert box
+
+dc ner Learning JS yncepts
+<html>
+
+<head>
+
+<script>
+
+function myFunction()
+
+f
+
+alert("I am an alert box!");
+</script>
+
+</head>
+
+<body>
+
+<input type="button" onclick="myFunction()” value="Show
+alert box" />
+
+</body>
+</html>
+
+
+document
+
+Cancel
+
+&
+
+ll
+|
+Q
+
+(¢) Run >
+
+Leave document
+
+<html
+
+<head>
+
+script type=
+
+function confirmation() {
+
+var answer = confirm( ) )
+if (answer) {
+alert( )
+else{
+alert( 5 5 4 i)
+}
+}
+script
+head>
+body
+<form:
+<input type="bu onclick= ion()" value=
+n
+form:
+body
+
+html>
+
+
+@ = BB © O (hap
+
+Leave document
+
+html
+
+head>
+
+script type=
+
+function confirmation() {
+
+var answer = confirm(“Leave a
+if (answer){
+alert(‘ y )
+}
+else{
+alert("Thanks fo g around!™)
+}
+}
+script
+head
+<body:
+<form:
+input type=" onclick= F value=
+form
+body
+
+html
+
+
+Syntax
+
+prompt (“sometext", “defaultvalue”) ;
+
+Example
+
+var name=prompt("Please enter your name", “Edcorner
+Learning |");
+
+if (name!=null «© name!="")
+
+x="Hello " + name + "! How are you today?";
+
+}
+
+@#=eaCS 0
+
+<html
+
+head:
+
+script type=" \
+
+function sayHello() {
+alert (“Hi "y
+
+}
+
+script
+
+head
+<body:
+input type
+
+body
+htm1>
+
+= tto onclick="sa
+
+Run >
+
+value=
+
+Say Hello
+
+
+@#2eas
+
+<html
+
+head:
+
+script type="
+function popup() {
+
+alert(“He »)
+}
+</script></head>
+input type="bu " value=
+onmouseover= onMouseout="
+
+</body></htm1>
+
+Run >
+
+<br
+
+onclick="'
+
+Click Mel!
+
+
+€ = B S ¢ ) Run >
+
+Click Mel!
+
+html
+
+body onload="
+
+script
+
+function checkCookies()
+
+{
+
+if (navigator. cookieEnabled==true)
+
+{
+alert ("Cc ib ae
+}
+
+else
+
+{
+alert("C bl »)
+}
+}</script
+p>An alert box should tell you if your browser has
+enabled cookies or not.</p>
+body html
+
+
+<script type="text/javascript">
+var txt="Hello World!";
+document .write(txt. length) ;
+</script>
+
+
+HELLO WORLD!
+
+<script type="text/javascript">
+var str="Hello world!";
+
+document .write(str.toUpperCase());
+</script>
+
+
+var string1 = new String("Hello")
+
+var string2 = new String(123)
+
+var string3 = new String(123.456)
+
+
+var string1 = "Hello";
+
+<p>Click the button to replace “Amazon " with "Amazon
+Kindle” in the paragraph below:</p>
+
+<button onclick Function()">Try it</button>
+function myFunction()
+
+{
+
+var st Amazon ™
+
+var n=str.replace( on”, "Amazon Kindle”);
+document .write(n) ;
+
+}
+
+</s
+
+4y
+
+y></ht
+
+pt></bo
+
+Click the button to replace "Amazon " with "Amazon Kindle" in the paragraph below:
+
+Ty it
+
+
+Visit Amazon Kindle
+
+<html>
+
+<p>Click the button to replace “Amazon ™ with "Amazon
+Kindle” in the paragraph below:</p>
+
+<button onclick="myFunction()">Try it</button>
+<script>
+
+function myFunction()
+
+if
+
+var str="Visit Amazon ";
+var n=str.replace("Amazon", “Amz
+document.write(n) ;
+
+}
+
+</script></body></html>
+
+
+The length property simply returns the number of characters in the
+string.
+
+For example
+
+var myName = new String("Edcorner");
+document.write(myName.length);
+
+will write the length of the string "Paul" (that is, 8) to the page.
+
+Substring Method
+var myString = "JavaScript";
+
+var mySubString = myString.substring(0,4);
+alert(mySubString);
+
+For example, to find the last character in a string, we
+could use the code
+
+var myString = prompt("Enter some text","Hello
+World!");
+
+var theLastChar = myString.charAt(myString.length - 1);
+document.write("The last character is " + theLastChar);
+
+For example, to find the last character in a string, we
+could use the code
+
+var myString = prompt("Enter some text","Hello
+World!");
+
+var theLastChar = myString.charAt(myString.length - 1);
+document.write("The last character is " + theLastChar);
+
+For example, to find the last character in a string, we
+could use the code
+
+var myString = prompt("Enter some text","Hello
+World!");
+
+var theLastChar = myString.charAt(myString.length - 1);
+document.write("The last character is " + theLastChar);
+
+The indexOf() and lastIndexOf() Methods—Finding a String Inside
+Another String
+
+<script language="JavaScript" type="text/javascript'>
+
+var myString = "Hello paul. How are you Paul";
+var foundAtPosition;
+
+foundAtPosition = myString.indexOf("Paul");
+alert(foundAtPosition);
+
+</script>
+
+<htm1><body><script>
+
+var str="Hello world!";
+document .write(str.match(“
+document.write(str.match("
+document .write(str.match(“
+document.write(str.match("
+</script></body></html>
+
+world") + "<br />");
+World") + "<br />");
+worlld") + “<br />");
+world!"));
+
+world
+null
+null
+world!
+
+
+Syntax for using properties/methods of Math:
+var x=Math.PI;
+var y=Math.sqrt(16);
+
+Math.E
+Math.Pl
+Math.SQRT2
+Math.SQRT1_2
+Math.LN2
+Math.LN10
+Math.LOG2E
+Math.LOG10E
+
+<!-- Edcorner Learning JS Concepts -->
+
+<script>
+
+Var a=10,b=20,c=5,d=2.1,e=2.8;
+document .write(Math.abs(e));
+document .write("<br>");
+document .write(Math.round(e));
+document .write("“<br>");
+document .write(Math.random()) 5;
+document .write("<br>");
+document .write(Math.max(e,d))5
+document .write(“<br>");
+document .write(Math.min(e,d));
+</script>
+
+<!-- Edcorner Learning JS Concepts -->
+
+Get the JavaScript Time
+
+The Date object has been created, and now we have a
+variable that holds the current date! To get the
+information we need to print out, we have to utilize some
+or all of the following functions:
+
+e  getTime() - Number of milliseconds since 1/1/1970 @
+12:00 AM
+
+e getSeconds() - Number of seconds (0-59)
+
+¢  getMinutes() - Number of minutes (0-59)
+
+e getHours() - Number of hours (0-23)
+
+e  getDay() - Day of the week(@-6). @ = Sunday, ... , 6 =
+Saturday
+
+¢  getDate() - Day of the month (0-31)
+
+e getMonth() - Number of month (@-11)
+
+e  getFullYear() - The four digit year (1970-9999)
+
+<script type="text/javascript">
+
+var currentTime = new Date()
+
+var month = currentTime.getMonth() + 1
+
+var day = currentTime.getDate()
+
+var year = currentTime.getFullYear()
+
+document .write(month + "/" + day + “/" + year)
+</script>|
+
+<script type="text/javascript">
+
+<l--
+
+var currentTime = new Date()
+
+var hours = currentTime.getHours()
+
+var minutes = currentTime.getMinutes()
+if (minutes < 10){
+
+minutes = “Q" + minutes
+document.write(hours + “:" + minutes + " “)
+
+if(hours > 11){
+document ..write(“PM")
+} else {
+
+document .write(“AM")
+
+}
+
+</script>
+
+
+icorner Learning JS Concepts
+
+<html><head><script>
+
+function openWin()
+
+{
+
+myWindow=window.open(“https: //www.amazon.com/dp/BO9P1PG2VI
+","_blank", “width=200, height=100");
+
+}
+
+function closeWin()
+
+myWindow.close();
+
+}
+
+</script></head><body>
+
+<input type="button” value="Open ‘myWindow'”
+onclick="openWin()" />
+
+<input type="button" value="Close ‘myWindow'™
+onclick="closeWin()" />
+
+</body></htm1>
+
+Open 'myWindow’
+
+| @ amazon.c
+
+Close 'myWindow'
+
+
+<!-- Edcorner Learning JS Concepts -->
+
+Example for Window Status:
+<html><head>
+
+<script>
+
+window.Status = "Hello and Welcome";
+</script></head></html1>
+
+<!-- Edcorner Learning JS Concepts -->
+
+<body>
+
+<a href="a.html">DateFunction</a></body>
+
+<script>
+
+document .bgColor="blue";
+
+document . fgColor="red"; document .write(“Hello world");
+document .title="Document Object";
+
+document. linkColor="aqua" ;
+
+document. alinkColor="pink";
+
+document .vlinkColor="brown" </script>
+
+
+<htm1><head><script>
+
+function butCheckForm_onclick()
+{
+var myForm = document. form1;
+if (myForm.txtAge.value == "" || myForm.txtName.value == "")
+{
+alert("P > complete a > ")5
+if (myForm.txtName.value == "")
+{
+myForm.txtName.focus();
+iy
+else
+{
+myForm.txtAge. focus();
+}
+}
+else
+alert (“Thar or completing t n " + myForm.txtName. value) ;
+}
+}
+function txtAge_onblur()
+{
+var txtAge = document. form1.txtAge;
+if (isNaN(txtAge.value) == true)
+c
+alert("F > ente ze");
+
+txtAge.focus();
+txtAge.select();
+
+Please enter the followii
+
+Name:
+
+[ Check Details
+
+
+}
+jj
+function txtName_onchange()
+
+{
+}
+
+</script>
+</head>
+<body>
+<form name=form1>
+Please enter the following details:
+<p>
+Name:
+<br>
+<input type="text" name=txtName onchange="txtName_onchange()“>
+<br>
+Age:
+<br>
+<input type="text" name=txtAge onblur="txtAge_onblur()” size=3
+maxlength=3>
+<br>
+<input type="button” value="Check Details” name=butCheckForm
+onclick="butCheckForm_onclick()">
+</form></body></html1>
+
+window.status = “Hi " + document.form1.txtName.value;

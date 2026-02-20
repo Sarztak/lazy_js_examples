@@ -1,0 +1,25 @@
+<!-- Edcorner Learning JS Concepts-->
+
+Use the default keyword to specify what to do if there is no match:
+Example
+
+If it is NOT Saturday or Sunday, then write a default message:
+
+var day=new Date().getDay();
+
+switch (day)
+
+{
+
+case 6:
+x="Today it's Saturday”;
+break;
+case Q:
+x="Today it's Sunday";
+break;
+default:
+x="Looking forward to the Weekend”;
+}
+
+The result of x will be:
+Looking forward to the Weekend

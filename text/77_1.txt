@@ -1,0 +1,19 @@
+<htm1><body><script>
+
+var str="Hello world!";
+document .write(str.match(“
+document.write(str.match("
+document .write(str.match(“
+document.write(str.match("
+</script></body></html>
+
+world") + "<br />");
+World") + "<br />");
+worlld") + “<br />");
+world!"));
+
+world
+null
+null
+world!
+

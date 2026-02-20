@@ -1,0 +1,27 @@
+<p>Click the button to replace “Amazon " with "Amazon
+Kindle” in the paragraph below:</p>
+
+<button onclick Function()">Try it</button>
+function myFunction()
+
+{
+
+var st Amazon ™
+
+var n=str.replace( on”, "Amazon Kindle”);
+document .write(n) ;
+
+}
+
+</s
+
+4y
+
+y></ht
+
+pt></bo
+
+Click the button to replace "Amazon " with "Amazon Kindle" in the paragraph below:
+
+Ty it
+

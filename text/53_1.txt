@@ -1,0 +1,40 @@
+document
+
+Cancel
+
+&
+
+ll
+|
+Q
+
+(¢) Run >
+
+Leave document
+
+<html
+
+<head>
+
+script type=
+
+function confirmation() {
+
+var answer = confirm( ) )
+if (answer) {
+alert( )
+else{
+alert( 5 5 4 i)
+}
+}
+script
+head>
+body
+<form:
+<input type="bu onclick= ion()" value=
+n
+form:
+body
+
+html>
+

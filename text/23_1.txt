@@ -1,0 +1,8 @@
+Operator English Example Result
+= Equal To x==y {false
+{= Not Equal To x!=y tue
+< ‘Less Than x<y true
+> Greater Than x>y false
+= ‘Less Than or EqualTo x<=y _ true
+>= Greater Than or Equal Tox>=y false
+

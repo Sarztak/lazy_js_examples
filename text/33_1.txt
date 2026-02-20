@@ -1,0 +1,10 @@
+<!-- Edcorner Learning JS Concepts
+
+<script type="text/javascript”>
+Var my Num = 7;
+
+if(myNum == 7){
+document .write(“Lucky 7!");
+}
+
+</script>

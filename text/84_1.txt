@@ -1,0 +1,9 @@
+<!-- Edcorner Learning JS Concepts -->
+
+Example for Window Status:
+<html><head>
+
+<script>
+
+window.Status = "Hello and Welcome";
+</script></head></html1>

@@ -1,0 +1,14 @@
+Escape Character Represented
+Sequences
+\b Backspace
+\f Form feed
+INew line
+\r Carriage return
+\t Tab
+\' Single quote
+\" Double quote
+\\ IBackslash
+‘NN INN is a hexadecimal number that identifies a character in the Latin-1
+
+character set.
+

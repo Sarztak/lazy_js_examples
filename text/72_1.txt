@@ -1,0 +1,15 @@
+The length property simply returns the number of characters in the
+string.
+
+For example
+
+var myName = new String("Edcorner");
+document.write(myName.length);
+
+will write the length of the string "Paul" (that is, 8) to the page.
+
+Substring Method
+var myString = "JavaScript";
+
+var mySubString = myString.substring(0,4);
+alert(mySubString);

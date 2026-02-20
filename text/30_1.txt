@@ -1,0 +1,15 @@
+You can send as many arguments as you like, separated
+by commas (,)
+
+myFunction(argument1,argumentz2)
+
+Declare the argument, as variables, when you declare
+the function:
+
+function myFunction(var1,var2)
+
+{
+
+some code
+
+}

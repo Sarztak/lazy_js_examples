@@ -1,0 +1,8 @@
+HELLO WORLD!
+
+<script type="text/javascript">
+var str="Hello world!";
+
+document .write(str.toUpperCase());
+</script>
+

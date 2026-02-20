@@ -1,0 +1,26 @@
+Show alert box
+
+dc ner Learning JS yncepts
+<html>
+
+<head>
+
+<script>
+
+function myFunction()
+
+f
+
+alert("I am an alert box!");
+</script>
+
+</head>
+
+<body>
+
+<input type="button" onclick="myFunction()” value="Show
+alert box" />
+
+</body>
+</html>
+

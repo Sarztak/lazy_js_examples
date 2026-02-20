@@ -1,0 +1,9 @@
+<!-- Edcorner Learning JS Concepts-->
+
+JavaScript document.write
+
+The final step of our script was to use a function called
+document.write, which writes a string into our HTML document.
+document.write can be used to write text, HTML, or a little of both.
+We passed the famous string of text to the function to spell out
+“Hello World!" which it printed to the screen.

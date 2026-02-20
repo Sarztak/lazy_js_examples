@@ -1,0 +1,12 @@
+<!-- Edcorner Learning JS Concepts -->
+
+<script type="text/javascript">
+var myNum = 10;
+
+if(myNum == 7){
+document .write("“Lucky 7!");
+felse{
+
+document .write("You're not very lucky today...");
+
+</script>

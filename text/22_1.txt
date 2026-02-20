@@ -1,0 +1,31 @@
+two plus ten =
+pt ten * ten = 10
+
+ten / tw
+
+script type="te
+
+var two =
+var ten =
+var linebreak =
+
+document .write(“two plus )
+var result = two + ten
+
+document ..write(result)
+
+document .write(linebreak)
+
+document .write( r=)
+result = ten * ten
+
+document .write(result)
+document .write(linebreak)
+
+document ..write(“ter two )
+result = ten / two
+document .write(result)
+
+script
+body>
+

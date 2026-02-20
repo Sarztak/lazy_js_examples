@@ -1,0 +1,9 @@
+comments in my JavaScript code!
+
+<script type="text/javascript">
+<!--
+
+document.write(“comments in my JavaScript code!");
+
+</script>
+

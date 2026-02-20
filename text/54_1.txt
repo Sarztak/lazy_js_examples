@@ -1,0 +1,30 @@
+@ = BB © O (hap
+
+Leave document
+
+html
+
+head>
+
+script type=
+
+function confirmation() {
+
+var answer = confirm(“Leave a
+if (answer){
+alert(‘ y )
+}
+else{
+alert("Thanks fo g around!™)
+}
+}
+script
+head
+<body:
+<form:
+input type=" onclick= F value=
+form
+body
+
+html
+

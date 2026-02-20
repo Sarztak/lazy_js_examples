@@ -1,0 +1,25 @@
+File myjs.js Contents:
+
+function popup() {
+alert(“Hello World”)
+
+}
+
+HTML © JavaScript Code:
+
+<html>
+
+<head>
+
+<script src="myjs.js">
+
+</script>
+
+</head>
+
+<body>
+
+<input type="button" onclick="popup()” value="Click Me!">
+</body>
+
+</html>

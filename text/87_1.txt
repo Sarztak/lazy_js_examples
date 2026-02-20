@@ -1,0 +1,37 @@
+<htm1><head><script>
+
+function butCheckForm_onclick()
+{
+var myForm = document. form1;
+if (myForm.txtAge.value == "" || myForm.txtName.value == "")
+{
+alert("P > complete a > ")5
+if (myForm.txtName.value == "")
+{
+myForm.txtName.focus();
+iy
+else
+{
+myForm.txtAge. focus();
+}
+}
+else
+alert (“Thar or completing t n " + myForm.txtName. value) ;
+}
+}
+function txtAge_onblur()
+{
+var txtAge = document. form1.txtAge;
+if (isNaN(txtAge.value) == true)
+c
+alert("F > ente ze");
+
+txtAge.focus();
+txtAge.select();
+
+Please enter the followii
+
+Name:
+
+[ Check Details
+

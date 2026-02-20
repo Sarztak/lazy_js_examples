@@ -1,0 +1,6 @@
+var string1 = new String("Hello")
+
+var string2 = new String(123)
+
+var string3 = new String(123.456)
+

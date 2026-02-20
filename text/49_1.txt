@@ -1,0 +1,13 @@
+FootballBaseballCricket
+
+<script type="text/javascript™>
+
+var myArray = new Array();
+
+myArray[@] = “Football”;
+myArray[1] = “Baseball”;
+myArray[2] = “Cricket”;
+
+document.write(myArray[@] + myArray[1] + myArray[2]);
+</script>
+

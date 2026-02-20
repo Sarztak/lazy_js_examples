@@ -1,0 +1,8 @@
+<!-- Edcorner Learning JS Concepts-->
+
+Next, we added an optional HTML comment that surrounds our
+JavaScript code. If a browser does not support JavaScript, it will
+not display our code in plain text to the user! The comment was
+ended with a "//-->" because "//" signifies a comment in JavaScript.
+We add that to prevent a browser from reading the end of the HTML
+comment in as a piece of JavaScript code.

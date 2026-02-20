@@ -1,0 +1,35 @@
+@
+
+html
+
+<head
+
+script type="te
+<l--
+
+function popup() {
+alert( llo We
+
+}
+
+/script>
+
+/head
+<body>
+
+input type="but onclick="
+value= >
+
+body
+
+html
+
+Hl
+)
+Q
+&
+
+Run
+
+popup
+

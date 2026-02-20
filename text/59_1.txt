@@ -1,0 +1,30 @@
+@#=eaCS 0
+
+<html
+
+head:
+
+script type=" \
+
+function sayHello() {
+alert (“Hi "y
+
+}
+
+script
+
+head
+<body:
+input type
+
+body
+htm1>
+
+= tto onclick="sa
+
+Run >
+
+value=
+
+Say Hello
+

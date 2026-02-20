@@ -1,0 +1,19 @@
+@ =e © O / hn
+
+button onclick= r ng','JS Try
+it</button>
+
+script>
+
+function myFunction(name, job)
+
+{
+
+t
+
+alert( “+ name + ", the " + job);
+
+}
+
+script>
+

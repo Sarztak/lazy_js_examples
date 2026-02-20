@@ -1,0 +1,26 @@
+<!-- Edcorner Learning JS Concepts -->
+
+Get the JavaScript Time
+
+The Date object has been created, and now we have a
+variable that holds the current date! To get the
+information we need to print out, we have to utilize some
+or all of the following functions:
+
+e  getTime() - Number of milliseconds since 1/1/1970 @
+12:00 AM
+
+e getSeconds() - Number of seconds (0-59)
+
+¢  getMinutes() - Number of minutes (0-59)
+
+e getHours() - Number of hours (0-23)
+
+e  getDay() - Day of the week(@-6). @ = Sunday, ... , 6 =
+Saturday
+
+¢  getDate() - Day of the month (0-31)
+
+e getMonth() - Number of month (@-11)
+
+e  getFullYear() - The four digit year (1970-9999)

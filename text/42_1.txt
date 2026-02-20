@@ -1,0 +1,35 @@
+<!-- Edcorner Learning JS Concepts -->
+Syntax
+
+for (variable=startvalue;variable<endvalue;variable-variable+increment)
+{
+
+code to be executed
+
+}
+
+Example
+for (i=@; i<5; i++)
+{
+x=x + "The number is
+iu
+The Break Statement
+The break statement breaks the loop and continue executing the code that follows after the
+loop (if any).
+Example
+for (i=0;1<10;i++)
+
++i+ "<br />";
+
+{
+
+if (i=-3)
+£
+break;
+}
+
+x=x + “The number is
+
+}
+
++ i+ “<br />";

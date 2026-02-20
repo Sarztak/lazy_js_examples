@@ -1,0 +1,31 @@
+How to Define a Function
+Syntax
+
+function functionname()
+{
+
+some code
+
+}
+
+HTML © JavaScript Code:
+<html>
+<head>
+<script type="text/javascript">
+<l--
+function popup() {
+alert(“Hello World”)
++
+
+//—>
+
+</script>
+
+</head>
+
+<body>
+
+<input type="button" onclick="popup()" value="popup™>
+</body>
+
+</html>

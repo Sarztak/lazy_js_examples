@@ -1,0 +1,8 @@
+For example, to find the last character in a string, we
+could use the code
+
+var myString = prompt("Enter some text","Hello
+World!");
+
+var theLastChar = myString.charAt(myString.length - 1);
+document.write("The last character is " + theLastChar);

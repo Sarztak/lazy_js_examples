@@ -1,0 +1,27 @@
+}
+jj
+function txtName_onchange()
+
+{
+}
+
+</script>
+</head>
+<body>
+<form name=form1>
+Please enter the following details:
+<p>
+Name:
+<br>
+<input type="text" name=txtName onchange="txtName_onchange()“>
+<br>
+Age:
+<br>
+<input type="text" name=txtAge onblur="txtAge_onblur()” size=3
+maxlength=3>
+<br>
+<input type="button” value="Check Details” name=butCheckForm
+onclick="butCheckForm_onclick()">
+</form></body></html1>
+
+window.status = “Hi " + document.form1.txtName.value;

@@ -1,0 +1,14 @@
+Syntax
+
+prompt (“sometext", “defaultvalue”) ;
+
+Example
+
+var name=prompt("Please enter your name", “Edcorner
+Learning |");
+
+if (name!=null «© name!="")
+
+x="Hello " + name + "! How are you today?";
+
+}

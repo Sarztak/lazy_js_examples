@@ -1,0 +1,10 @@
+Hello World!
+
+<html>
+<body>
+<script type="text/JavaScript"™>
+document .write("“Hello Wor] )
+</body>
+
+</html>
+

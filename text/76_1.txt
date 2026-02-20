@@ -1,0 +1,12 @@
+The indexOf() and lastIndexOf() Methods—Finding a String Inside
+Another String
+
+<script language="JavaScript" type="text/javascript'>
+
+var myString = "Hello paul. How are you Paul";
+var foundAtPosition;
+
+foundAtPosition = myString.indexOf("Paul");
+alert(foundAtPosition);
+
+</script>

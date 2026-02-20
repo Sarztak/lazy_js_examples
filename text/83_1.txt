@@ -1,0 +1,35 @@
+icorner Learning JS Concepts
+
+<html><head><script>
+
+function openWin()
+
+{
+
+myWindow=window.open(“https: //www.amazon.com/dp/BO9P1PG2VI
+","_blank", “width=200, height=100");
+
+}
+
+function closeWin()
+
+myWindow.close();
+
+}
+
+</script></head><body>
+
+<input type="button” value="Open ‘myWindow'”
+onclick="openWin()" />
+
+<input type="button" value="Close ‘myWindow'™
+onclick="closeWin()" />
+
+</body></htm1>
+
+Open 'myWindow’
+
+| @ amazon.c
+
+Close 'myWindow'
+

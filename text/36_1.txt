@@ -1,0 +1,14 @@
+<!-- Edcorner Learning JS Concepts -->
+if (time<10)
+x="Good morning”;
+i
+else if (time<20)
+{
+x="Good day";
+}
+else
+x="Good evening”;
+
+}
+The result of x will be:
+Good day

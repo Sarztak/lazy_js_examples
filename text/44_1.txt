@@ -1,0 +1,24 @@
+<!-- Edcorner Learning JS Concepts -->
+
+Syntax
+while (variable<endvalue)
+
+if
+
+code to be executed
+
+t
+Note: The < could be any comparing operator.
+Example
+
+The example below defines a loop that starts with i=@. The loop will continue to run as long
+as i is less than 5. i will increase by 1 each time the loop runs:
+
+Example
+
+while (i<5)
+{
+x=x + "The number is " + i+ “<br />";
+itt;
+
+y

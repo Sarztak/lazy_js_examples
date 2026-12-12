@@ -40,7 +40,6 @@ if __name__ == "__main__":
     paths = [text_path for text_path in Path("./text").glob("*.txt")] 
 
     paths = sorted(paths)
-    breakpoint() 
     for text_path in paths:
         with open(text_path, 'r') as r:
             lines = r.readlines()
